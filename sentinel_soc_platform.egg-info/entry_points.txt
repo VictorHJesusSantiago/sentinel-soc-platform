@@ -1,0 +1,2 @@
+[console_scripts]
+sentinel-soc = sentinel_soc.cli:main

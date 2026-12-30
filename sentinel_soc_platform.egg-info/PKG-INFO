@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: sentinel-soc-platform
+Version: 0.1.0
+Summary: Local defensive security operations platform with a synthetic SOC workflow
+Requires-Python: >=3.11
